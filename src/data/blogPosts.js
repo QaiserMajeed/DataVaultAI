@@ -50,7 +50,7 @@ export const blogPosts = [
                 ]
             },
             { type: 'h2', content: 'Pricing' },
-            { type: 'p', content: ['Café QR is priced per venue per month, starting at £9.99 for Order & Pay and going up to £59 for multi-site groups. Every plan has a one-month free trial with no card required, no contract and no setup fee. Current plans are on the ', { text: 'Café QR pricing page', href: 'https://cafeqr.app/pricing' }, ', and early UK venues can check the ', { text: 'founding venue offer', href: 'https://cafeqr.app/founding-venues' }, '.'] },
+            { type: 'p', content: ['Café QR is priced per venue per month, starting at £9.99 for Order & Pay and going up to £59 for multi-site groups. Every plan has a one-month free trial with no card required, no contract and no setup fee. Current plans are on the ', { text: 'Café QR pricing page', href: 'https://cafeqr.app/pricing' }, ', and the guest side is explained on the ', { text: 'QR table ordering', href: 'https://cafeqr.app/qr-table-ordering' }, ' page.'] },
             { type: 'h2', content: 'Try it' },
             { type: 'p', content: ['If you run a café, bakery, takeaway, bar or pub, you can ', { text: 'start a free trial of Café QR', href: 'https://cafeqr.app/get-started' }, ' or read more about our ', { text: 'POS system for cafés', href: 'https://cafeqr.app/pos-system-for-cafes' }, '. If you want a product like this built for your own business, ', { text: 'get in touch with DataVault.AI', href: '/#contact' }, '.'] }
         ]
